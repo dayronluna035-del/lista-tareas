@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Mis Tareas</h1>
+      <p class="app__subtitle">Practicando Git y GitHub</p>
+    </header>
+
+    <form id="form-tarea" class="form">
+      <input id="input-tarea" type="text" placeholder="Escribe una tarea..." autocomplete="off" required>
+      <button type="submit">Agregar</button>
+    </form>
+
+    <ul id="lista-tareas" class="lista"></ul>
+
+    <footer class="app__footer">
+      <span id="contador">0 tareas pendientes</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
