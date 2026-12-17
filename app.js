@@ -66,3 +66,19 @@ form.addEventListener("submit", (evento) => {
 });
 
 render();
+
+
+// ===== Modo oscuro =====
+const btnTema = document.getElementById("btn-tema");
+
+function aplicarTema(oscuro) {
+  document.body.classList.toggle("oscuro", oscuro);
+  btnTema.textContent = oscuro ? "☀️" : "🌙";
+  localStorage.setItem("tema", oscuro ? "oscuro" : "claro");
+}
+
+btnTema.addEventListener("click", () => {
+  aplicarTema(!document.body.classList.contains("oscuro"));
+});
+
+aplicarTema(localStorage.getItem("tema") === "oscuro");
