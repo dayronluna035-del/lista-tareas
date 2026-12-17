@@ -116,3 +116,29 @@ body {
   color: var(--texto-suave);
   font-size: 0.9rem;
 }
+
+
+/* ===== Modo oscuro ===== */
+body.oscuro {
+  --fondo: #0d1117;
+  --tarjeta: #161b22;
+  --texto: #e6edf3;
+  --texto-suave: #8b949e;
+  --borde: #30363d;
+}
+
+.app__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.btn-tema {
+  border: 1px solid var(--borde);
+  background: var(--tarjeta);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
